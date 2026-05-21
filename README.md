@@ -1,6 +1,6 @@
 # sembr
 
-Codex skill for applying Semantic Line Breaks (SemBr)
+Agent skill for applying Semantic Line Breaks (SemBr)
 to plain text and compatible markup
 such as Markdown, LaTeX, and similar source formats.
 
@@ -8,6 +8,11 @@ The skill preserves text content exactly
 and only adds or removes line breaks.
 It is intended for reflowing prose source
 without changing rendered output.
+
+For CLI and MCP use,
+I made an alternative tool
+[sembr](https://github.com/admk/sembr)
+that uses local finetuned BERT models to perform semantic linebreaks.
 
 ## Contents
 
